@@ -1,0 +1,60 @@
+{
+  // Takes effect on save; colors you remove come from base
+  "name": "Adventure Time",
+  "base": "dusk",
+  "dark": true,
+  "tintedTab": false,
+  "colors": {
+    "frame": "#1C1A3E",
+    "card": "#1F1D45",
+    "popup": "#1F1D45",
+    "text": "#C7C7D4",
+    "textMuted": "#717192",
+    "textDim": "#717192",
+    "accent": "#5F72C6",
+    "accentFill": "#5F72C6",
+    "selection": "#33386E",
+    "error": "#A02733",
+    "warning": "#CE7837",
+    "gutter": {
+      "normal": "#8F8F8F",
+      "current": "#DDDDDD"
+    },
+    "git": {
+      "modified": "#B0A878",
+      "added": "#3F72E2",
+      "deleted": "#A02733",
+      "conflict": "#D2602D"
+    },
+    "syntax": {
+      "text": "#F8DCC0",
+      "keyword": "#E19773",
+      "type": "#A86D3B",
+      "string": "#76BA53",
+      "number": "#E19773",
+      "comment": "#9E9E9E",
+      "function": "#E1D797",
+      "decorator": "#E19773",
+      "property": "#CACCCA",
+      "interpolation": "#76BA53"
+    },
+    "ansi": {
+      "black": "#29274A",
+      "red": "#A02733",
+      "green": "#549235",
+      "yellow": "#CE7837",
+      "blue": "#2B53AB",
+      "magenta": "#665993",
+      "cyan": "#26977B",
+      "white": "#C7C7D4",
+      "brightBlack": "#717192",
+      "brightRed": "#FC5F5A",
+      "brightGreen": "#9EFF6E",
+      "brightYellow": "#EFC11A",
+      "brightBlue": "#1997C6",
+      "brightMagenta": "#9B5953",
+      "brightCyan": "#5AFCD4",
+      "brightWhite": "#C7C7D4"
+    }
+  }
+}

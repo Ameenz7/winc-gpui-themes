@@ -1,0 +1,60 @@
+{
+  // Takes effect on save; colors you remove come from base
+  "name": "Alduin",
+  "base": "ink",
+  "dark": true,
+  "tintedTab": true,
+  "colors": {
+    "frame": "#262626",
+    "card": "#1C1C1C",
+    "popup": "#1C1C1C",
+    "text": "#9E9E9E",
+    "textMuted": "#878787",
+    "textDim": "#878787",
+    "accent": "#83A598",
+    "accentFill": "#458588",
+    "selection": "#293E3F",
+    "error": "#8B5F61",
+    "warning": "#9D906C",
+    "gutter": {
+      "normal": "#8F8F8F",
+      "current": "#DDDDDD"
+    },
+    "git": {
+      "modified": "#B0A878",
+      "added": "#87AFAF",
+      "deleted": "#8B5F61",
+      "conflict": "#8B5F61"
+    },
+    "syntax": {
+      "text": "#DDDDDD",
+      "keyword": "#E19773",
+      "type": "#A86D3B",
+      "string": "#76BA53",
+      "number": "#E19773",
+      "comment": "#9E9E9E",
+      "function": "#E1D797",
+      "decorator": "#E19773",
+      "property": "#CACCCA",
+      "interpolation": "#76BA53"
+    },
+    "ansi": {
+      "black": "#262626",
+      "red": "#8B5F61",
+      "green": "#7A875F",
+      "yellow": "#9D906C",
+      "blue": "#87AFAF",
+      "magenta": "#AF8787",
+      "cyan": "#878787",
+      "white": "#9E9E9E",
+      "brightBlack": "#878787",
+      "brightRed": "#8B5F61",
+      "brightGreen": "#7A875F",
+      "brightYellow": "#9D906C",
+      "brightBlue": "#87AFAF",
+      "brightMagenta": "#AF8787",
+      "brightCyan": "#878787",
+      "brightWhite": "#9E9E9E"
+    }
+  }
+}

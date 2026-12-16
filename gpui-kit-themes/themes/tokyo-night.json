@@ -1,0 +1,60 @@
+{
+  // Takes effect on save; colors you remove come from base
+  "name": "Tokyo Night",
+  "base": "winc-night",
+  "dark": true,
+  "tintedTab": true,
+  "colors": {
+    "frame": "#161720",
+    "card": "#1A1B26",
+    "popup": "#1A1B26",
+    "text": "#C0CAF5",
+    "textMuted": "#565F89",
+    "textDim": "#565F89",
+    "accent": "#7AA2F7",
+    "accentFill": "#7AA2F7",
+    "selection": "#394669",
+    "error": "#F7768E",
+    "warning": "#E0AF68",
+    "gutter": {
+      "normal": "#565F89",
+      "current": "#C0CAF5"
+    },
+    "git": {
+      "modified": "#E0AF68",
+      "added": "#9ECE6A",
+      "deleted": "#F7768E",
+      "conflict": "#F7768E"
+    },
+    "syntax": {
+      "text": "#C0CAF5",
+      "keyword": "#F7768E",
+      "type": "#7DCFFF",
+      "string": "#9ECE6A",
+      "number": "#E0AF68",
+      "comment": "#565F89",
+      "function": "#7AA2F7",
+      "decorator": "#F7768E",
+      "property": "#C0CAF5",
+      "interpolation": "#9ECE6A"
+    },
+    "ansi": {
+      "black": "#1F212E",
+      "red": "#F7768E",
+      "green": "#9ECE6A",
+      "yellow": "#E0AF68",
+      "blue": "#7AA2F7",
+      "magenta": "#565F89",
+      "cyan": "#7DCFFF",
+      "white": "#C0CAF5",
+      "brightBlack": "#565F89",
+      "brightRed": "#F7768E",
+      "brightGreen": "#9ECE6A",
+      "brightYellow": "#E0AF68",
+      "brightBlue": "#7AA2F7",
+      "brightMagenta": "#565F89",
+      "brightCyan": "#7DCFFF",
+      "brightWhite": "#C0CAF5"
+    }
+  }
+}

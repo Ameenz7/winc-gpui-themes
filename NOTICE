@@ -1,0 +1,16 @@
+gpui-kit Themes for Winc
+
+This repository contains color themes from gpui-kit
+(https://github.com/longbridge/gpui-kit), Copyright 2024 - 2026 Longbridge,
+licensed under the Apache License, Version 2.0 (gpui-kit-themes/LICENSE).
+
+The files in sources/gpui-kit are unmodified copies from gpui-kit 0.13.0.
+
+The files in gpui-kit-themes/themes are modified: they were converted from
+gpui-kit's theme format to Winc's theme format by tools/convert.py. Pure black
+editor backgrounds were replaced with each theme's own background color, a
+text selection color was derived where the theme defines none, and syntax
+colors were mapped onto Winc's smaller set of syntax categories.
+
+This is an unofficial conversion, not made or endorsed by Longbridge or by
+the Winc developers.

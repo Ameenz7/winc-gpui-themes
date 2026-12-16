@@ -1,0 +1,60 @@
+{
+  // Takes effect on save; colors you remove come from base
+  "name": "macOS Classic Light",
+  "base": "sky",
+  "dark": false,
+  "tintedTab": true,
+  "colors": {
+    "frame": "#F7F7F7",
+    "card": "#FFFFFF",
+    "popup": "#F5F5F5",
+    "text": "#000000",
+    "textMuted": "#707070",
+    "textDim": "#707070",
+    "accent": "#0060DE",
+    "accentFill": "#0060DE",
+    "selection": "#BFD7F7",
+    "error": "#D21F07",
+    "warning": "#B59A00",
+    "gutter": {
+      "normal": "#929292",
+      "current": "#000000"
+    },
+    "git": {
+      "modified": "#319A00",
+      "added": "#0060DE",
+      "deleted": "#D21F07",
+      "conflict": "#D21F07"
+    },
+    "syntax": {
+      "text": "#000000",
+      "keyword": "#0433FF",
+      "type": "#6F42C1",
+      "string": "#036A07",
+      "number": "#0433FF",
+      "comment": "#007FFF",
+      "function": "#0000A2",
+      "decorator": "#0433FF",
+      "property": "#333333",
+      "interpolation": "#036A07"
+    },
+    "ansi": {
+      "black": "#EAEAEA",
+      "red": "#D21F07",
+      "green": "#319A00",
+      "yellow": "#B59A00",
+      "blue": "#0060DE",
+      "magenta": "#9A0068",
+      "cyan": "#007E8A",
+      "white": "#000000",
+      "brightBlack": "#707070",
+      "brightRed": "#D21F07",
+      "brightGreen": "#319A00",
+      "brightYellow": "#B59A00",
+      "brightBlue": "#0060DE",
+      "brightMagenta": "#9A0068",
+      "brightCyan": "#007E8A",
+      "brightWhite": "#000000"
+    }
+  }
+}

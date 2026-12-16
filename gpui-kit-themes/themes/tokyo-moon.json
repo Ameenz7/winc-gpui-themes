@@ -1,0 +1,60 @@
+{
+  // Takes effect on save; colors you remove come from base
+  "name": "Tokyo Moon",
+  "base": "winc-slate",
+  "dark": true,
+  "tintedTab": true,
+  "colors": {
+    "frame": "#1E2030",
+    "card": "#222436",
+    "popup": "#222436",
+    "text": "#C0CAF5",
+    "textMuted": "#6E738D",
+    "textDim": "#6E738D",
+    "accent": "#82AAFF",
+    "accentFill": "#82AAFF",
+    "selection": "#414F76",
+    "error": "#ED8796",
+    "warning": "#FFC777",
+    "gutter": {
+      "normal": "#6E738D",
+      "current": "#C0CAF5"
+    },
+    "git": {
+      "modified": "#FFC777",
+      "added": "#C3E88D",
+      "deleted": "#ED8796",
+      "conflict": "#ED8796"
+    },
+    "syntax": {
+      "text": "#C0CAF5",
+      "keyword": "#ED8796",
+      "type": "#86E1FC",
+      "string": "#C3E88D",
+      "number": "#FFC777",
+      "comment": "#6E738D",
+      "function": "#82AAFF",
+      "decorator": "#ED8796",
+      "property": "#C0CAF5",
+      "interpolation": "#C3E88D"
+    },
+    "ansi": {
+      "black": "#2D3149",
+      "red": "#FF757F",
+      "green": "#C3E88D",
+      "yellow": "#FFC777",
+      "blue": "#82AAFF",
+      "magenta": "#6E738D",
+      "cyan": "#86E1FC",
+      "white": "#C0CAF5",
+      "brightBlack": "#6E738D",
+      "brightRed": "#FF757F",
+      "brightGreen": "#C3E88D",
+      "brightYellow": "#FFC777",
+      "brightBlue": "#82AAFF",
+      "brightMagenta": "#6E738D",
+      "brightCyan": "#86E1FC",
+      "brightWhite": "#C0CAF5"
+    }
+  }
+}

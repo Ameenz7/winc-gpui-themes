@@ -1,0 +1,60 @@
+{
+  // Takes effect on save; colors you remove come from base
+  "name": "Tokyo Storm",
+  "base": "dusk",
+  "dark": true,
+  "tintedTab": false,
+  "colors": {
+    "frame": "#202435",
+    "card": "#24283B",
+    "popup": "#24283B",
+    "text": "#C0CAF5",
+    "textMuted": "#565F89",
+    "textDim": "#565F89",
+    "accent": "#7AA2F7",
+    "accentFill": "#7AA2F7",
+    "selection": "#404F77",
+    "error": "#F7768E",
+    "warning": "#E0AF68",
+    "gutter": {
+      "normal": "#363C58",
+      "current": "#B0B9E2"
+    },
+    "git": {
+      "modified": "#B0A878",
+      "added": "#3F72E2",
+      "deleted": "#F7768E",
+      "conflict": "#D2602D"
+    },
+    "syntax": {
+      "text": "#B0B9E2",
+      "keyword": "#E19773",
+      "type": "#A86D3B",
+      "string": "#76BA53",
+      "number": "#E19773",
+      "comment": "#9E9E9E",
+      "function": "#E1D797",
+      "decorator": "#E19773",
+      "property": "#CACCCA",
+      "interpolation": "#76BA53"
+    },
+    "ansi": {
+      "black": "#292E42",
+      "red": "#F7768E",
+      "green": "#9ECE6A",
+      "yellow": "#E0AF68",
+      "blue": "#7AA2F7",
+      "magenta": "#B283F8",
+      "cyan": "#7DCFFF",
+      "white": "#C0CAF5",
+      "brightBlack": "#565F89",
+      "brightRed": "#F7768E",
+      "brightGreen": "#9ECE6A",
+      "brightYellow": "#E0AF68",
+      "brightBlue": "#7AA2F7",
+      "brightMagenta": "#B283F8",
+      "brightCyan": "#7DCFFF",
+      "brightWhite": "#C0CAF5"
+    }
+  }
+}

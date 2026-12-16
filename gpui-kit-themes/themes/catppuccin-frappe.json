@@ -1,0 +1,60 @@
+{
+  // Takes effect on save; colors you remove come from base
+  "name": "Catppuccin Frappe",
+  "base": "winc-slate",
+  "dark": true,
+  "tintedTab": true,
+  "colors": {
+    "frame": "#1D202B",
+    "card": "#232634",
+    "popup": "#1E202B",
+    "text": "#C6D0F5",
+    "textMuted": "#979DB5",
+    "textDim": "#979DB5",
+    "accent": "#8CAAEE",
+    "accentFill": "#8CAAEE",
+    "selection": "#455070",
+    "error": "#3B2E2E",
+    "warning": "#E7D682",
+    "gutter": {
+      "normal": "#979DB5",
+      "current": "#C6D0F5"
+    },
+    "git": {
+      "modified": "#E7D682",
+      "added": "#A6D189",
+      "deleted": "#3B2E2E",
+      "conflict": "#E78284"
+    },
+    "syntax": {
+      "text": "#C6D0F5",
+      "keyword": "#E78284",
+      "type": "#8CAAEE",
+      "string": "#A6D189",
+      "number": "#E78284",
+      "comment": "#51576D",
+      "function": "#8CAAEE",
+      "decorator": "#E78284",
+      "property": "#C6D0F5",
+      "interpolation": "#A6D189"
+    },
+    "ansi": {
+      "black": "#2C303F",
+      "red": "#E78284",
+      "green": "#A6D189",
+      "yellow": "#E7D682",
+      "blue": "#8CAAEE",
+      "magenta": "#9882E7",
+      "cyan": "#81C8BE",
+      "white": "#C6D0F5",
+      "brightBlack": "#979DB5",
+      "brightRed": "#E78284",
+      "brightGreen": "#A6D189",
+      "brightYellow": "#E7D682",
+      "brightBlue": "#8CAAEE",
+      "brightMagenta": "#9882E7",
+      "brightCyan": "#81C8BE",
+      "brightWhite": "#C6D0F5"
+    }
+  }
+}

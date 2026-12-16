@@ -1,0 +1,60 @@
+{
+  // Takes effect on save; colors you remove come from base
+  "name": "Catppuccin Mocha",
+  "base": "winc-night",
+  "dark": true,
+  "tintedTab": true,
+  "colors": {
+    "frame": "#11111B",
+    "card": "#181825",
+    "popup": "#1E1E2E",
+    "text": "#CDD6F4",
+    "textMuted": "#6C7086",
+    "textDim": "#6C7086",
+    "accent": "#89B4FA",
+    "accentFill": "#89B4FA",
+    "selection": "#3C4A69",
+    "error": "#F38BA8",
+    "warning": "#F9E2AF",
+    "gutter": {
+      "normal": "#6C7086",
+      "current": "#CDD6F4"
+    },
+    "git": {
+      "modified": "#F9E2AF",
+      "added": "#A6E3A1",
+      "deleted": "#F38BA8",
+      "conflict": "#F38BA8"
+    },
+    "syntax": {
+      "text": "#CDD6F4",
+      "keyword": "#F5C2E7",
+      "type": "#89B4FA",
+      "string": "#A6E3A1",
+      "number": "#F9E2AF",
+      "comment": "#6C7086",
+      "function": "#89B4FA",
+      "decorator": "#F5C2E7",
+      "property": "#CDD6F4",
+      "interpolation": "#A6E3A1"
+    },
+    "ansi": {
+      "black": "#302D41",
+      "red": "#F38BA8",
+      "green": "#A6E3A1",
+      "yellow": "#F9E2AF",
+      "blue": "#89B4FA",
+      "magenta": "#F5C2E7",
+      "cyan": "#94E2D5",
+      "white": "#CDD6F4",
+      "brightBlack": "#6C7086",
+      "brightRed": "#F38BA8",
+      "brightGreen": "#A6E3A1",
+      "brightYellow": "#F9E2AF",
+      "brightBlue": "#89B4FA",
+      "brightMagenta": "#F5C2E7",
+      "brightCyan": "#94E2D5",
+      "brightWhite": "#CDD6F4"
+    }
+  }
+}
