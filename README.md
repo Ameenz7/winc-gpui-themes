@@ -45,6 +45,34 @@ Requires Winc 0.3.601 or later.
 | Tokyo | Tokyo Night, Tokyo Storm, Tokyo Moon |
 | Twilight | Twilight |
 
+## Convert a Zed theme
+
+Zed themes are GPUI themes too, so the same converter turns any [Zed](https://zed.dev) theme into a Winc plugin. You need Python 3 and Winc 0.3.601 or later on your `PATH`; nothing else has to be installed.
+
+```sh
+git clone https://github.com/ameenz7/winc-gpui-themes
+winc-gpui-themes/tools/zed2winc.sh path/to/my-theme.json
+```
+
+This writes a plugin folder named after the theme (`./my-theme`) and an installable `my-theme-1.0.0.zip` next to it. In Winc, choose **Settings > Plugins > Add plugin > Choose ZIP Archive** and pick the zip. Every variant in the file (for example a light and a dark one) becomes its own theme.
+
+The input can also be a folder of Zed theme files, such as the `themes/` folder of a Zed theme extension; they all go into one plugin. Options:
+
+| Option | Default |
+| --- | --- |
+| `-o folder` | the theme's name, in the current folder |
+| `--name id` | the theme's name in lower case, e.g. `one` |
+| `--display "Name"` | the theme's `name` |
+| `--publisher id` | the theme's `author`, e.g. `zed-industries` |
+| `--version x.y.z` | `1.0.0` |
+| `--license SPDX-id` | none |
+
+The plugin ID is `publisher.id`. The script refuses to write into an existing folder that isn't a plugin folder.
+
+**Supported:** Zed theme files using schema `v0.1.0` and `v0.2.0` (the current one); for other versions the script warns and still tries. Interface, editor, git, diagnostic, terminal and syntax colors are mapped. As with the gpui-kit themes, Zed's finer syntax categories fall back to Winc's eight, and settings Winc has no equivalent for are dropped: italic and bold syntax styles (Winc's importer skips them), players other than the first, and `background.appearance`.
+
+Check the original theme's license before you publish a conversion of it.
+
 ## How the conversion works
 
 gpui-kit themes describe interface colors (panels, tabs, title bar), editor colors and tree-sitter syntax colors. `tools/convert.py` maps them to a VS Code color theme, and Winc's own `winc plugin import-vscode` turns that into Winc's theme format. Using Winc's importer keeps the result in step with what Winc expects.
@@ -64,14 +92,6 @@ tools/build.sh          # regenerate gpui-kit-themes/
 tools/build.sh --zip    # also pack a .zip into dist/
 ```
 
-`tools/convert.py` also reads [Zed](https://zed.dev) theme files, since Zed themes are GPUI themes too. To convert a Zed theme for your own use:
-
-```sh
-python3 tools/convert.py path/to/zed-themes out/vscode-ext --name my-theme --display "My Theme" --publisher me --version 1.0.0 --license "" --source "from My Theme"
-winc plugin import-vscode out/vscode-ext -o out/plugin
-```
-
-Check a theme's license before you publish a conversion of it.
 
 ## License
 
